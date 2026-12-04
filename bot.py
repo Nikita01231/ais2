@@ -19,7 +19,7 @@ from aiogram.types import (
 )
 
 # Конфигурация бота на bothost.ru (Python 3.11)
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9093773730:AAEIIsLT8XZ50Pw6EU1a1GpLYput9sLXqyU")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9016371933:AAEmJnqH_1Zc6885mfLvu4c6cOdCU4euVRE")
 ADMIN_PASSWORD = os.getenv("ADMIN_PASSWORD", "nik0")
 API_SECRET = os.getenv("API_SECRET", "ais_grade_secret_2026")
 API_PORT = int(os.getenv("PORT", os.getenv("API_PORT", "8080")))
